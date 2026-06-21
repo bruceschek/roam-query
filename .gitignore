@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Personal Roam graph backup (contains private notes and API tokens) and generated pages
+input/
+output/
+
+# macOS
+.DS_Store

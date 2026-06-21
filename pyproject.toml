@@ -1,0 +1,6 @@
+[project]
+name = "roam-query"
+version = "0.1.0"
+description = "Interactively query and reconstruct pages from a Roam Research graph backup"
+requires-python = ">=3.12"
+dependencies = []
